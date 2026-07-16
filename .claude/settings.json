@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL --max-time 8 -o /tmp/test2.jpg -w \"picsum: HTTP %{http_code}, size %{size_download} bytes, type %{content_type}\\\\n\" \"https://picsum.photos/400/300\")",
+      "Bash(SCRATCH=/private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad node verify3.js)",
+      "Bash(grep -n \"니트 가디건\" -A -8 -B 8 /Users/choidohan/Desktop/skala-front/product-gallery/index.html)",
+      "WebSearch",
+      "Bash(mkdir -p /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview)",
+      "Bash(curl -sL 'https://commons.wikimedia.org/wiki/Special:FilePath/Men'\\\\''s_long-sleeve_T-shirt.jpg?width=500' -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/shirt.jpg)",
+      "Bash(curl -sL https://commons.wikimedia.org/wiki/Special:FilePath/High_waisted_jeans_1435042736.jpg?width=500 -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/pants.jpg)",
+      "Bash(curl -sL https://commons.wikimedia.org/wiki/Special:FilePath/Aran_cardigan.jpg?width=500 -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/cardigan.jpg)",
+      "Bash(curl -sL https://commons.wikimedia.org/wiki/Special:FilePath/Reusable_Bag.jpg?width=500 -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/bag.jpg)",
+      "Bash(curl -sL https://commons.wikimedia.org/wiki/Special:FilePath/Polo_shirt.jpg?width=500 -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/shirt2.jpg)",
+      "Bash(curl -w \"%{http_code}\\\\n\" -sL \"https://commons.wikimedia.org/wiki/Special:FilePath/Polo_shirt.jpg?width=500\" -o /dev/null)",
+      "Bash(curl -w '%{http_code}\\\\n' -sL https://commons.wikimedia.org/wiki/Special:FilePath/WP_polo_shirt_FRONT_Merchandise_shots-24_cropped.jpg?width=500 -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/c78af424-1c15-40f1-a9ee-c74d479d5d9e/scratchpad/preview/shirt3.jpg)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh api *)",
+      "Bash(curl -s \"https://api.github.com/repos/1Marc/modern-todomvc-vanillajs/git/trees/master?recursive=true\")",
+      "Bash(curl -sL \"https://api.github.com/repos/1Marc/modern-todomvc-vanillajs/git/trees/master?recursive=true\" -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/tree.json)",
+      "Bash(curl -sL \"https://api.github.com/repos/1Marc/modern-todomvc-vanillajs\")",
+      "Bash(curl -sL \"https://api.github.com/repos/1Marc/modern-todomvc-vanillajs/git/trees/main?recursive=true\")",
+      "Bash(curl -sL https://raw.githubusercontent.com/1Marc/modern-todomvc-vanillajs/main/js/app.js -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/ref-app.js)",
+      "Bash(curl -sL https://raw.githubusercontent.com/1Marc/modern-todomvc-vanillajs/main/js/store.js -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/ref-store.js)",
+      "Bash(curl -sL https://raw.githubusercontent.com/1Marc/modern-todomvc-vanillajs/main/js/helpers.js -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/ref-helpers.js)",
+      "Bash(curl -sL https://raw.githubusercontent.com/1Marc/modern-todomvc-vanillajs/main/index.html -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/ref-index.html)",
+      "Bash(curl -sL https://raw.githubusercontent.com/1Marc/modern-todomvc-vanillajs/main/css/index.css -o /private/tmp/claude-501/-Users-choidohan-Desktop-skala-front/fd85322a-c62b-4755-b184-3fc992db4917/scratchpad/ref-index.css)",
+      "Bash(node --check js/app.js)",
+      "Bash(node --check js/storage.js)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('data/quotes.json','utf8'\\)\\); console.log\\('quotes.json OK'\\)\")",
+      "Bash(npx --yes playwright --version)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(node test-todo.mjs)",
+      "Bash(pkill -f \"http.server 5511\")",
+      "Bash(git add *)"
+    ]
+  }
+}
