@@ -1,0 +1,256 @@
+:root {
+	--bg: #f6f5fb;
+	--surface: #ffffff;
+	--text: #1e1b2e;
+	--text-muted: #6b7280;
+	--primary: #7c3aed;
+	--primary-hover: #6d28d9;
+	--border: #e4e1f0;
+	--shadow: 0 2px 6px rgba(30, 27, 46, 0.08);
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: system-ui, "Apple SD Gothic Neo", sans-serif;
+	background: var(--bg);
+	color: var(--text);
+	padding-top: 64px;
+}
+
+/* 상단 고정 헤더 */
+.topbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 64px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 0 2rem;
+	background: var(--surface);
+	box-shadow: var(--shadow);
+	z-index: 1000;
+}
+
+.logo {
+	font-weight: 700;
+	font-size: 1.25rem;
+	color: var(--primary);
+}
+
+.logo span {
+	color: var(--text);
+}
+
+.topbar-desc {
+	display: none;
+	font-size: 0.85rem;
+	color: var(--text-muted);
+}
+
+@media (min-width: 640px) {
+	.topbar-desc {
+		display: block;
+	}
+}
+
+/* 본문 공통 */
+.form-page,
+.result-page {
+	max-width: 640px;
+	margin: 0 auto;
+	padding: 2rem 1.25rem 4rem;
+}
+
+.page-title {
+	font-size: 1.75rem;
+	margin-bottom: 1.5rem;
+}
+
+/* 폼 그룹 */
+fieldset {
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 1.25rem 1.5rem 1.5rem;
+	margin-bottom: 1.5rem;
+	background: var(--surface);
+}
+
+legend {
+	padding: 0 0.5rem;
+	font-weight: 700;
+	color: var(--primary);
+}
+
+.form-row {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	margin-bottom: 1rem;
+}
+
+.form-row:last-child {
+	margin-bottom: 0;
+}
+
+.form-row label,
+.row-label {
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+	width: 100%;
+	padding: 0.65rem 0.75rem;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	font-size: 1rem;
+	font-family: inherit;
+	background: var(--bg);
+	color: var(--text);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	scroll-margin-top: 88px;
+}
+
+textarea {
+	resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+	outline: none;
+	border-color: var(--primary);
+	box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+.choice-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.25rem;
+}
+
+.choice {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+	font-weight: 400;
+	font-size: 0.95rem;
+	cursor: pointer;
+}
+
+.choice input {
+	width: auto;
+}
+
+.agree-row {
+	font-size: 0.9rem;
+}
+
+.agree-row a {
+	color: var(--primary);
+}
+
+.form-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 0.75rem;
+	margin-top: 1rem;
+}
+
+/* 버튼: 특이도 데모 (.btn 기본 -> .btn-primary 로 우선순위 상승) */
+.btn {
+	padding: 0.7rem 1.5rem;
+	border-radius: 8px;
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	font-size: 1rem;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--shadow);
+}
+
+.btn-primary {
+	background: var(--primary);
+	border-color: var(--primary);
+	color: #fff;
+}
+
+.btn-primary:hover {
+	background: var(--primary-hover);
+	border-color: var(--primary-hover);
+	box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
+
+/* 결과 페이지 */
+.welcome-msg {
+	color: var(--text-muted);
+	margin-bottom: 0.5rem;
+}
+
+.result-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1.5rem 0 2rem;
+	background: var(--surface);
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: var(--shadow);
+}
+
+.result-table th,
+.result-table td {
+	text-align: left;
+	padding: 0.75rem 1rem;
+	border-bottom: 1px solid var(--border);
+}
+
+.result-table th {
+	width: 35%;
+	color: var(--text-muted);
+	font-weight: 600;
+	background: var(--bg);
+}
+
+.result-table tr:last-child th,
+.result-table tr:last-child td {
+	border-bottom: none;
+}
+
+.back-link {
+	display: inline-block;
+	text-decoration: none;
+}
+
+/* 모바일 대응 */
+@media (max-width: 520px) {
+	.topbar {
+		padding: 0 1rem;
+	}
+
+	.form-actions {
+		flex-direction: column-reverse;
+	}
+
+	.btn {
+		width: 100%;
+	}
+}
