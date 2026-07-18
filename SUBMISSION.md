@@ -2,7 +2,7 @@
 
 4개 과제를 진행하면서 느낀 점을 자유 양식으로 정리했습니다.
 
-> 각 프로젝트를 브라우저에서 실행해 캡처한 화면입니다. 원본 파일은 [`submission-images/`](submission-images/)에 있습니다.
+> 각 프로젝트를 브라우저에서 실행해 캡처한 화면입니다. 이미지는 GitHub 저장소의 [`submission-images/`](https://github.com/DoHanChoi/skala-front/tree/main/submission-images)에서 불러오므로, 보려면 인터넷 연결이 필요합니다.
 
 ## ① 회원가입 & 결과 페이지 (`day1-signup-form/`)
 
@@ -10,13 +10,13 @@
 
 **스크린샷**:
 - 데스크톱 폼
-  ![회원가입 폼](submission-images/day1-1-signup-desktop.png)
+  ![회원가입 폼](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-1-signup-desktop.png)
 - 모바일 폼
-  ![회원가입 폼 모바일](submission-images/day1-1-signup-mobile.png)
+  ![회원가입 폼 모바일](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-1-signup-mobile.png)
 - 유효성 검증 실패(아이디 2자·비밀번호 3자)
-  ![검증 실패](submission-images/day1-1-signup-validation.png)
+  ![검증 실패](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-1-signup-validation.png)
 - result.html 결과 테이블(비밀번호 미노출 확인)
-  ![결과 페이지](submission-images/day1-1-result.png)
+  ![결과 페이지](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-1-result.png)
 
 **배운 점 / 어려웠던 점**: `required`·`pattern`·`minlength` 같은 HTML 표준 속성만으로도 자바스크립트 없이 상당한 검증이 가능하다는 걸 확인했다. 반대로 `method="get"`으로 폼을 전송하면 값이 그대로 URL 쿼리스트링에 노출된다는 점(특히 비밀번호)이 마음에 걸려서, 결과 페이지에서 비밀번호만 화면에 표시하지 않도록 처리했다 — 근본적으로는 POST + 서버 저장이 맞는 방식이라는 점을 인지하고 있다.
 
@@ -28,11 +28,11 @@
 
 **스크린샷**:
 - 데스크톱 전체 페이지(히어로·갤러리·먹거리·영상)
-  ![데스크톱 전체](submission-images/day1-2-desktop-full-page.png)
+  ![데스크톱 전체](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-desktop-full-page.png)
 - 명소 갤러리 hover(확대 + 그림자)
-  ![갤러리 hover](submission-images/day1-2-gallery-hover.png)
+  ![갤러리 hover](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-gallery-hover.png)
 - 모바일 전체 페이지
-  ![모바일](submission-images/day1-2-mobile.png)
+  ![모바일](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-mobile.png)
 
 **배운 점 / 어려웠던 점**: 고정 내비게이션(`position: fixed`) 아래로 앵커 이동을 하면 섹션 제목이 내비에 가려지는 문제가 있었는데, `scroll-margin-top`을 섹션에 주는 것으로 해결했다 — `scroll-behavior: smooth` 한 줄만으로는 부족했던 부분이라 기억해둘 만하다. 실제 제주 여행 영상을 저작권 문제없이 구하기 어려워, 용도가 명확한 자유이용 영상(해안 드론 영상)으로 대체하고 화면에 대체 사실을 문구로 밝혔다.
 
@@ -44,11 +44,11 @@ CSS 변수(`:root`) 8개로 색 테마를 정의하고 `body.dark` 오버라이�
 
 **스크린샷**:
 - 데스크톱 3열 라이트 모드
-  ![라이트 모드](submission-images/day2-1-desktop-light.png)
+  ![라이트 모드](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day2-1-desktop-light.png)
 - 데스크톱 3열 다크 모드
-  ![다크 모드](submission-images/day2-1-desktop-dark.png)
+  ![다크 모드](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day2-1-desktop-dark.png)
 - 모바일 1열
-  ![모바일](submission-images/day2-1-mobile-light.png)
+  ![모바일](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day2-1-mobile-light.png)
 
 **배운 점 / 어려웠던 점**: CSS 변수를 쓰면 다크모드 전환이 클래스 하나(`body.dark`) 토글만으로 끝난다는 걸 직접 체감했다. `prefers-reduced-motion` 미디어쿼리로 모션 최소화 접근성까지 챙긴 점이 만족스럽다.
 
@@ -60,9 +60,9 @@ CSS 변수(`:root`) 8개로 색 테마를 정의하고 `body.dark` 오버라이�
 
 **스크린샷**:
 - 할 일 추가 + 완료 토글(취소선) + 하단 요약
-  ![할 일 목록](submission-images/day2-2-all.png)
+  ![할 일 목록](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day2-2-all.png)
 - 다크 모드
-  ![다크 모드](submission-images/day2-2-dark.png)
+  ![다크 모드](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day2-2-dark.png)
 
 **배운 점 / 어려웠던 점**: 이벤트 위임(부모 `<ul>`에 리스너 1회)을 쓰니 항목을 추가/삭제해도 별도로 리스너를 다시 붙일 필요가 없다는 걸 확인했다. ES 모듈은 `file://`에서 CORS 오류가 나서 반드시 서버로 열어야 한다는 점을 README에 명시해두었다.
 
@@ -75,11 +75,11 @@ CSS 변수(`:root`) 8개로 색 테마를 정의하고 `body.dark` 오버라이�
 여행지 소개 페이지의 필수 요구사항은 "내비 클릭 시 해당 섹션으로 이동"까지였는데, 여기에 더해 스크롤 위치에 따라 지금 보고 있는 섹션의 메뉴가 자동으로 강조되도록 만들었다. `IntersectionObserver`로 각 섹션(홈·명소·먹거리·영상)의 뷰포트 진입을 감지해 해당 nav 링크에 `active` 클래스를 토글하는 방식이다. 고정 내비게이션 높이를 고려해 `rootMargin`을 화면 상단 40%~하단 55% 구간으로 좁혀서, 섹션이 "화면 중앙 부근에 있을 때"를 현재 섹션으로 판정하도록 했다. `scroll` 이벤트를 직접 리스닝하지 않기 때문에 스크롤 중 불필요한 연산이 없다는 것도 이 방식의 장점이다.
 
 - 명소 섹션을 보는 중 → nav의 "명소"가 강조
-  ![스크롤 스파이 - 명소](submission-images/day1-2-scrollspy-gallery.png)
+  ![스크롤 스파이 - 명소](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-scrollspy-gallery.png)
 - 먹거리 섹션을 보는 중 → nav의 "먹거리"가 강조
-  ![스크롤 스파이 - 먹거리](submission-images/day1-2-scrollspy-food.png)
+  ![스크롤 스파이 - 먹거리](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-scrollspy-food.png)
 - 영상 섹션을 보는 중 → nav의 "영상"이 강조
-  ![스크롤 스파이 - 영상](submission-images/day1-2-scrollspy-video.png)
+  ![스크롤 스파이 - 영상](https://raw.githubusercontent.com/DoHanChoi/skala-front/main/submission-images/day1-2-scrollspy-video.png)
 
 ### 요구사항 외 추가로 고민한 부분
 
