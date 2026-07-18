@@ -5,7 +5,7 @@ CSS 변수 기반 다크모드와 반응형 Grid 레이아웃을 적용한 상�
 ## 파일 구조
 
 ```
-product-gallery/
+day2-product-gallery/
 ├── index.html   # 상단바 · 히어로 · 상품 그리드(카드 6개) · 푸터
 ├── css/style.css
 └── js/app.js    # 다크모드 토글 클릭 핸들러 (6줄)
@@ -13,12 +13,12 @@ product-gallery/
 
 ## 요구사항 체크리스트
 
-**필수**
+### 필수 요구사항
 - [x] `:root`에 색상 변수 8개 정의(`--bg --surface --text --text-muted --primary --border --shadow --shadow-hover`) 후 전 구간 `var()` 사용, `body.dark`에서 값만 교체
 - [x] 상품 카드 `display:grid` + `repeat(3,1fr)` 3열 배치, 카드 6개
 - [x] 상단바 `justify-content:space-between` + `.nav-menu{margin-left:auto}` Flexbox 정렬
 
-**세부**
+### 세부 요구사항
 - [x] `@media(max-width:900px)` → 2열, `@media(max-width:600px)` → 1열 + 내비 메뉴 숨김
 - [x] 카드 `:hover` → `transform:translateY(-8px)` + `box-shadow` 강화, `transition` 적용
 - [x] 히어로 제목/부제 `@keyframes fade-up` 등장 애니메이션(0.1s/0.35s 순차 delay), 다크모드 버튼(🌙↔☀️)으로 테마 전환
@@ -39,7 +39,7 @@ product-gallery/
 
 ## 실행 방법
 
-VS Code에서 `product-gallery/index.html` 우클릭 → **Open with Live Server** 또는 `python -m http.server`로 정적 서버를 띄워 접속.
+VS Code Live Server 또는 `python -m http.server`로 정적 서버를 띄워 접속.
 
 ## 테스트 결과
 

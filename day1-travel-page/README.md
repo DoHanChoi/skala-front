@@ -16,12 +16,16 @@
 - [x] `video` 요소에 `controls`·`poster` 적용
 - [x] 히어로 배경은 gradient 오버레이 + 이미지, 카드 hover 시 `transform: scale()` 확대
 
+### 추가과제
+- [x] 스크롤 위치에 따라 현재 보고 있는 섹션의 nav 링크를 자동으로 강조하는 스크롤 스파이 내비게이션 (`js/app.js`, `IntersectionObserver`)
+
 ## 핵심 개념
 
 - **시맨틱 요소**: `div`와 화면상 같지만 역할을 명시 → SEO·접근성·가독성 향상, `main`은 페이지당 하나
 - **미디어 요소**: `figure`+`figcaption`으로 이미지와 설명을 묶고, `img`의 `alt`·`video`의 `controls`/`poster`/`source`를 사용
 - **앵커 이동**: `a href="#id"`로 섹션 점프, `html { scroll-behavior: smooth }` 한 줄로 부드럽게. 고정 내비 높이만큼 `scroll-margin-top`을 섹션에 줘서 제목이 내비에 가리지 않도록 처리
 - **CSS 핵심**: gradient+이미지 배경 겹치기, `position: fixed` + `z-index`, 자손 결합자, `hover` + `scale`
+- **스크롤 스파이**: `IntersectionObserver`로 각 섹션의 뷰포트 진입을 감지해 nav 링크에 `active` 클래스 토글. `scroll` 이벤트를 직접 리스닝하는 방식보다 스크롤 중 불필요한 연산이 없고, `rootMargin`으로 "현재 섹션"의 판정 기준선을 자유롭게 조정 가능
 
 ## 설계 노트 (요구사항 외 판단)
 
@@ -36,6 +40,7 @@
 ### 검증 테스트
 - **이미지 hover**: 명소 카드에 마우스 오버 → 카드가 떠오르고 이미지가 살짝 확대(zoom)
 - **맨 위로**: 푸터의 '↑ 맨 위로' 클릭 → 최상단으로 이동
+- **스크롤 스파이**: 페이지를 아래로 스크롤 → 현재 화면에 보이는 섹션에 맞춰 상단 nav 링크가 색상·굵기·밑줄로 자동 강조되고, 항상 하나의 링크만 강조됨
 
 ### 결과 확인 테스트
 - **alt 확인**: 개발자도구에서 이미지 로딩 차단 → 모든 `img`에 의미 있는 `alt` 존재

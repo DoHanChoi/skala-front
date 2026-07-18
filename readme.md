@@ -7,7 +7,7 @@ SK㈜ AX 「HTML·CSS·JavaScript 실습 가이드」의 Day 1~2 종합실습 4�
 | Day | 프로젝트 | 핵심 개념 | 폴더 |
 |---|---|---|---|
 | Day 1 | ① 회원가입 & 결과 페이지 | Form/Input 유형, `required`/`pattern`/`minlength` 유효성 검증, `fieldset`, 고정 헤더, GET 쿼리스트링 → 결과 테이블 렌더링 | [`day1-signup-form/`](day1-signup-form/) |
-| Day 1 | ② 여행지 소개 페이지 | 시맨틱 HTML(`header`/`nav`/`main`/`section`/`article`/`aside`/`footer`), `figure`/`figcaption`, `video`, 고정 내비 + 앵커 스크롤, gradient 히어로 | [`day1-travel-page/`](day1-travel-page/) |
+| Day 1 | ② 여행지 소개 페이지 | 시맨틱 HTML(`header`/`nav`/`main`/`section`/`article`/`aside`/`footer`), `figure`/`figcaption`, `video`, 고정 내비 + 앵커 스크롤, gradient 히어로, 스크롤 스파이(`IntersectionObserver`) | [`day1-travel-page/`](day1-travel-page/) |
 | Day 2 | ③ 반응형 상품 카드 갤러리 | CSS 변수(`:root`)·다크모드, CSS Grid + Flexbox, Media Query 반응형, `@keyframes` 등장 애니메이션 | [`day2-product-gallery/`](day2-product-gallery/) |
 | Day 2 | ④ 인터랙티브 할 일 관리 앱 | 배열/객체 상태 관리, DOM·이벤트 위임, ES 모듈 분리, `localStorage`, `async`/`await` + `fetch` | [`day2-todo-app/`](day2-todo-app/) |
 
@@ -31,5 +31,4 @@ SK㈜ AX 「HTML·CSS·JavaScript 실습 가이드」의 Day 1~2 종합실습 4�
 - [x] 각 과제 실행 결과 캡처화면 (4개 프로젝트) → [`submission-images/`](submission-images/), [`SUBMISSION.md`](SUBMISSION.md)에 삽입
 - [x] 소스코드 (본 저장소)
 - [x] 본인이 직접 정리한 결과물에 대한 평가 → [`SUBMISSION.md`](SUBMISSION.md)
-- [ ] 본인 GitHub 주소를 텍스트파일로 구글드라이브에 업로드
-- [ ] (옵션) 추가과제 진행 여부 명시 → `SUBMISSION.md`에 기재
+- [x] (옵션) 추가과제 진행 여부 명시 → `SUBMISSION.md`에 기재

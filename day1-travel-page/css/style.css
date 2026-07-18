@@ -79,6 +79,28 @@ body {
 	color: var(--primary);
 }
 
+/* 스크롤 스파이: IntersectionObserver로 현재 섹션의 링크 강조 */
+.site-nav a {
+	position: relative;
+	padding-bottom: 4px;
+}
+
+.site-nav a.active {
+	color: var(--primary);
+	font-weight: 700;
+}
+
+.site-nav a.active::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -4px;
+	height: 2px;
+	background: var(--primary);
+	border-radius: 2px;
+}
+
 @media (max-width: 560px) {
 	.site-nav ul {
 		gap: 0.9rem;
