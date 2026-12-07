@@ -33,7 +33,9 @@
       "Bash(echo \"EXIT:$?\")",
       "Bash(node test-todo.mjs)",
       "Bash(pkill -f \"http.server 5511\")",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
     ]
   }
 }
